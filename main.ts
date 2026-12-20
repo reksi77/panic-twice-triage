@@ -8,10 +8,12 @@
 // lands its last word on the mechanism itself.
 import { mkdirSync, writeFileSync } from "node:fs";
 
+// Tightened from a 154-character first draft: the formal throat-clearing
+// ("I am out of the office", "please", "because") only delayed the turn,
+// so it is cut and the colon snaps straight from instruction to rule.
 const line =
-  "I am out of the office until January 5. If your message is truly " +
-  "urgent, please send it again on January 6, because I triage my " +
-  "inbox by who panics twice.";
+  "Out of office until Jan 5. If it's truly urgent, send it again on " +
+  "Jan 6: I triage my inbox by who panics twice.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line + "\n", "utf8");
